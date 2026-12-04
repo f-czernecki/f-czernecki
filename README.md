@@ -10,4 +10,4 @@ Typical directory layout (varies per project):
 * `/hardware` — wiring notes, schematics, and PCB files (where applicable)
 * `/media` — bench photos, CAD captures, and test clips
 
-Feel free to follow me on [LinkedIn](https://www.linkedin.com/in/czernecki-filip))
+Feel free to follow me on [LinkedIn](https://www.linkedin.com/in/czernecki-filip)
